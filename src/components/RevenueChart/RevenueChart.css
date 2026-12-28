@@ -1,0 +1,53 @@
+/* ─── RevenueChart ───────────────────────────────────────────────────────────*/
+.revenue-card {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.revenue-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.revenue-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.revenue-card-filter {
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 10px;
+  font-family: var(--font);
+  font-size: 12px;
+  color: var(--text-secondary);
+  background: var(--bg-page);
+  outline: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+.revenue-card-filter:hover { border-color: var(--primary); color: var(--primary); }
+
+.revenue-legend {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.revenue-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.revenue-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}

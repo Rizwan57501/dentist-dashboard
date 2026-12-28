@@ -1,0 +1,130 @@
+/* ─── Billing, Line Items & Printable Sheet Styles ───────────────────────────*/
+.line-items-box {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  background: var(--bg-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.line-item-row {
+  display: grid;
+  grid-template-columns: 1.8fr 72px 100px 32px;
+  gap: 8px;
+  align-items: center;
+}
+
+.line-item-remove {
+  width: 32px;
+  height: 36px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--danger);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.line-item-remove:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.invoice-calc-summary {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.invoice-calc-row {
+  display: flex;
+  justify-content: space-between;
+  color: var(--text-secondary);
+}
+
+.invoice-calc-row.total {
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+  font-weight: 700;
+  font-size: 14.5px;
+  color: var(--text-primary);
+}
+
+/* Printable Sheet Preview inside Modal */
+.print-sheet {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 20px;
+  background: #FFFFFF;
+}
+
+.print-sheet-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.print-clinic-name {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0F2920;
+}
+
+.print-clinic-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.print-meta-right {
+  text-align: right;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.print-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 12.5px;
+}
+
+.print-items-table th {
+  text-align: left;
+  padding: 8px 10px;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.print-items-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+  .line-item-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .print-meta-right {
+    text-align: left;
+  }
+}

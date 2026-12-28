@@ -1,0 +1,300 @@
+/* ─── Help Center Page ───────────────────────────────────────────────────────*/
+.help-hero {
+  padding: 24px;
+  margin-bottom: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.help-hero-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.help-search-wrap {
+  max-width: 560px;
+  width: 100%;
+}
+
+.help-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
+}
+
+.help-search-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  background: var(--bg-surface);
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font);
+  transition: var(--transition);
+}
+
+.help-search-item:hover {
+  border-color: var(--primary);
+  background: var(--primary-light);
+}
+
+.help-search-item-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.help-search-item-desc {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Quick-Access Category Cards */
+.help-cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.help-cat-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: left;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  font-family: var(--font);
+}
+
+.help-cat-card:hover {
+  border-color: var(--primary);
+}
+
+.help-cat-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.help-cat-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.help-cat-desc {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Section Wrapper */
+.help-section {
+  margin-bottom: var(--space-lg);
+}
+
+.help-section-head {
+  margin-bottom: 14px;
+}
+
+.help-section-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.help-section-sub {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Getting Started */
+.help-onboarding-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.help-step-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.help-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #0F2920;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.help-step-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.help-step-detail {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+/* FAQ Accordion */
+.help-faq-card {
+  overflow: hidden;
+}
+
+.help-faq-item {
+  border-bottom: 1px solid var(--border-light);
+}
+
+.help-faq-item:last-child {
+  border-bottom: none;
+}
+
+.help-faq-trigger {
+  width: 100%;
+  padding: 15px 20px;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font);
+  transition: background-color 0.15s ease;
+}
+
+.help-faq-trigger:hover {
+  background: var(--bg-surface);
+}
+
+.help-faq-q {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.help-faq-answer {
+  padding: 0 20px 16px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* User Guide */
+.help-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.help-guide-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.help-guide-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.help-guide-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.help-guide-steps {
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+/* Contact Support */
+.help-support-card {
+  padding: 22px;
+}
+
+.help-support-banner {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--success-light);
+  border: 1px solid rgba(22, 163, 74, 0.25);
+  color: var(--success);
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 1024px) {
+  .help-cat-grid,
+  .help-onboarding-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .help-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .help-cat-grid,
+  .help-onboarding-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .help-hero,
+  .help-support-card {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,93 @@
+/* ─── Inventory Management Page ──────────────────────────────────────────────*/
+.inv-header-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.inv-alerts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.inv-alert-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.inv-alert-pill.red   { background: rgba(220, 38, 38, 0.05); border-color: rgba(220, 38, 38, 0.22); color: var(--danger); }
+.inv-alert-pill.amber { background: rgba(217, 119, 6, 0.05); border-color: rgba(217, 119, 6, 0.22); color: var(--warning); }
+
+.inv-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.inv-tab-btn {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.inv-tab-btn:hover {
+  background: var(--bg-surface);
+  color: var(--text-primary);
+}
+
+.inv-tab-btn.active {
+  background: var(--primary-light);
+  color: var(--primary);
+  border-color: rgba(27, 107, 80, 0.2);
+}
+
+.inv-expiry-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.inv-expiry-tag.expired {
+  background: var(--danger-light);
+  color: var(--danger);
+}
+
+.inv-expiry-tag.soon {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+@media (max-width: 1024px) {
+  .inv-alerts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .inv-alerts-grid {
+    grid-template-columns: 1fr;
+  }
+}

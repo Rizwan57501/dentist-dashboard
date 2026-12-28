@@ -1,0 +1,10 @@
+/* App-level layout overrides — clears Vite default styles */
+#root {
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  display: block;
+}

@@ -1,0 +1,233 @@
+/* ─── Dashboard Page ─────────────────────────────────────────────────────────*/
+.dashboard-page {
+  width: 100%;
+}
+
+.dashboard-page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.dashboard-page-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.dashboard-page-sub {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+
+.dashboard-page-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dashboard-date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+
+.dashboard-period-select {
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: var(--transition);
+}
+
+.dashboard-period-select:hover,
+.dashboard-period-select:focus {
+  border-color: var(--primary);
+}
+
+/* ─── Row layouts ────────────────────────────────────────────────────────── */
+.dashboard-row {
+  display: grid;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.dashboard-row:last-child {
+  margin-bottom: 0;
+}
+
+.dashboard-row-2 {
+  grid-template-columns: 1fr 1fr;
+}
+
+.dashboard-row-chart {
+  grid-template-columns: 1.7fr 1fr;
+}
+
+@media (max-width: 1024px) {
+  .dashboard-row-chart,
+  .dashboard-row-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Today's Appointments Table ─────────────────────────────────────────── */
+.appt-card {
+  padding: var(--space-lg);
+  min-width: 0;
+}
+
+.appt-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--space-md);
+}
+
+.appt-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.appt-card-sub {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.appt-date-badge {
+  font-size: 12px;
+  color: var(--primary);
+  background: var(--primary-light);
+  padding: 4px 10px;
+  border-radius: 99px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.appt-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.appt-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.appt-table th {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.appt-table td {
+  padding: 12px;
+  font-size: 13px;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.appt-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.appt-table tbody tr:hover {
+  background: var(--bg-surface);
+}
+
+.appt-patient-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.appt-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.appt-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.appt-cell-muted {
+  color: var(--text-secondary);
+}
+
+.appt-time {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.appt-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.appt-status-badge.status-confirmed {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.appt-status-badge.status-waiting {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+.appt-status-badge.status-completed {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.appt-status-badge.status-cancelled {
+  background: var(--danger-light);
+  color: var(--danger);
+}

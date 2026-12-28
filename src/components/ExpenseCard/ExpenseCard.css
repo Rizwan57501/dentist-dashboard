@@ -1,0 +1,75 @@
+/* ─── ExpenseCard ────────────────────────────────────────────────────────────*/
+.expense-card {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.expense-card-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.expense-donut-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.expense-donut-center {
+  position: absolute;
+  text-align: center;
+  pointer-events: none;
+}
+
+.expense-donut-total {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.expense-donut-label {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.expense-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-legend-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.expense-legend-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expense-legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.expense-legend-name {
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+
+.expense-legend-pct {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
